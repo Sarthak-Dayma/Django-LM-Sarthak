@@ -1,0 +1,7 @@
+django>=4.2
+django-treebeard>=7.0.0
+faker>=37.6.0
+fpdf2>=2.8.4
+markdown>=3.9
+pillow>=11.3.0
+django-debug-toolbar>=6.0.0
